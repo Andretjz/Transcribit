@@ -6,7 +6,7 @@ fastapi==0.135.1
 uvicorn==0.41.0
 
 # ML / Audio
-torch==2.8.0+cu126
+torch==2.13.0
 torchaudio==2.8.0+cu126
 whisperx==3.8.1
 pyannote-audio==4.0.4
@@ -27,4 +27,4 @@ pandas==3.0.1
 scipy==1.17.1
 
 # NOTE: torch with CUDA 12.6 must be installed separately:
-# pip install torch==2.8.0+cu126 torchaudio==2.8.0+cu126 --index-url https://download.pytorch.org/whl/cu126
+# pip install torch==2.13.0 torchaudio==2.8.0+cu126 --index-url https://download.pytorch.org/whl/cu126
